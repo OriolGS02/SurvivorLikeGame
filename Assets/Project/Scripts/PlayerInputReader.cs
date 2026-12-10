@@ -30,12 +30,12 @@ public class PlayerInputReader : MonoBehaviour
     {
         InputActionMap map = actions.FindActionMap("Player");
 
-       // move = map["Move"];
+        move = map["Move"];
         aim = map["Aim"];
         attack = map["Attack"];
-        //interact = map["Interact"];
-        //dash = map["Dash"];
-        //pause = map["Pause"];
+        interact = map["Interact"];
+        dash = map["Dash"];
+        pause = map["Pause"];
 
 
 
